@@ -22,7 +22,7 @@ Projects include an onboard computer vision model, drone runtime software, a gro
 YOLOv12 model, asynchronous WebSocket communication, autonomous
 flight workflows, operator controls, mission data synchronization, cloud platform and operator application development.
 
-**Stack:** Python, PyTorch, OpenCV, MAVSDK, NVIDIA Jetson, FastAPI,
+**Stack:** Rust, Python, PyTorch, OpenCV, MAVSDK, NVIDIA Jetson, FastAPI,
 TypeScript, React, Tauri
 
 [Watch Demo →](./Anchor%20Dynamics%20Demo.mp4)
