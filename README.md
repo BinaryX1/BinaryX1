@@ -2,7 +2,7 @@
 
 CS @ SFU · Software Development Intern @ Boeing · Incoming SDE Intern @ Amazon
 
-[LinkedIn](https://www.linkedin.com/in/binaryxiao/) | [HORUS Demo →](./Anchor%20Dynamics%20Demo.mp4)
+[LinkedIn](https://www.linkedin.com/in/binaryxiao/) | [HORUS Demo](./Anchor%20Dynamics%20Demo.mp4)
 
 <table width="100%">
   <tr>
