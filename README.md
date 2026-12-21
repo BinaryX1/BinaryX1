@@ -4,20 +4,18 @@ CS @ SFU · Software Development Intern @ Boeing · Incoming SDE Intern @ Amazon
 
 [LinkedIn](https://www.linkedin.com/in/binaryxiao/)
 
-<!-- Uncomment after uploading your project images
 <p align="center">
-  <img src="assets/horus.jpg" width="48%" />
-  <img src="assets/robotics.jpg" width="48%" />
+  <img src="./anchor%20drone.png" height="260" alt="HORUS Drone" />
+  <img src="./anchor%20ui.png" height="260" alt="HORUS Ground Control" />
 </p>
--->
 
-Hi there! My name is Binary Xiao, I am a software developer with experience in backend systems, applied machine learning, and robotics. 
+Hi there! My name is Binary Xiao, I am a software developer with experience in backend systems, applied machine learning, and robotics.
 
 ## Featured Engineering Work
 
-### HORUS | Anchor Dynamics — Autonomous UAV Platform
+### HORUS | Autonomous UAV Platform
 
-Co-developing an autonomous drone platform for search and rescue. 
+Co-developing an autonomous drone platform for search and rescue.
 Projects include an onboard computer vision model, drone runtime software, a ground control application, and a cloud platform application.
 
 **My work:** Real-time thermal video inference with a fine-tuned
@@ -27,10 +25,12 @@ flight workflows, operator controls, and mission data synchronization.
 **Stack:** Python, PyTorch, OpenCV, MAVSDK, NVIDIA Jetson, FastAPI,
 TypeScript, React, Tauri
 
+[Watch Demo →](./Anchor%20Dynamics%20Demo.mp4)
+
 ### Boeing — Enterprise Analytics Infrastructure
 
 Developing backend services and end-to-end features for an
-enterprise aircraft maintenance analytics platform. 
+enterprise aircraft maintenance analytics platform.
 
 **Stack:** Python, PyArrow, Apache Spark, Databricks, GraphQL,
 Redis, React
@@ -42,3 +42,5 @@ grasp proposals, semantic reasoning, and physics-based simulation
 to select grasps suited to household tasks.
 
 **Stack:** Python, PyTorch, 3D point clouds, AnyGrasp, MuJoCo
+
+[Read Research Report →](./semantic%20grasping%20report.pdf)
