@@ -2,7 +2,7 @@
 
 CS @ SFU · Software Development Intern @ Boeing · Incoming SDE Intern @ Amazon
 
-[LinkedIn](https://www.linkedin.com/in/binaryxiao/) | [HORUS Demo](./Anchor%20Dynamics%20Demo.mp4)
+[LinkedIn](https://www.linkedin.com/in/binaryxiao/) | [HORUS Demo](https://drive.google.com/file/d/1tbu1uFkK055MPQbjQseWIA0KTpJr2tui/view?usp=sharing)
 
 <table width="100%">
   <tr>
@@ -31,7 +31,7 @@ flight workflows, operator controls, mission data synchronization, cloud platfor
 **Stack:** Rust, Python, PyTorch, OpenCV, MAVSDK, NVIDIA Jetson, FastAPI,
 TypeScript, React, Tauri
 
-[Watch Demo →](./Anchor%20Dynamics%20Demo.mp4)
+[Watch Demo →](https://drive.google.com/file/d/1tbu1uFkK055MPQbjQseWIA0KTpJr2tui/view?usp=sharing)
 
 ### Boeing — Enterprise Analytics Infrastructure
 
