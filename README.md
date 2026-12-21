@@ -20,7 +20,7 @@ Projects include an onboard computer vision model, drone runtime software, a gro
 
 **My work:** Real-time thermal video inference with a fine-tuned
 YOLOv12 model, asynchronous WebSocket communication, autonomous
-flight workflows, operator controls, and mission data synchronization.
+flight workflows, operator controls, mission data synchronization, cloud platform and operator application development.
 
 **Stack:** Python, PyTorch, OpenCV, MAVSDK, NVIDIA Jetson, FastAPI,
 TypeScript, React, Tauri
