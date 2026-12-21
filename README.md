@@ -4,10 +4,16 @@ CS @ SFU · Software Development Intern @ Boeing · Incoming SDE Intern @ Amazon
 
 [LinkedIn](https://www.linkedin.com/in/binaryxiao/)
 
-<p align="center">
-  <img src="./anchor%20drone.png" height="260" alt="HORUS Drone" />
-  <img src="./anchor%20ui.png" height="260" alt="HORUS Ground Control" />
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%">
+      <img src="./anchor%20drone.png" width="100%" alt="HORUS Drone" />
+    </td>
+    <td width="50%">
+      <img src="./anchor%20ui.png" width="100%" alt="HORUS Ground Control" />
+    </td>
+  </tr>
+</table>
 
 Hi there! My name is Binary Xiao, I am a software developer with experience in backend systems, applied machine learning, and robotics.
 
