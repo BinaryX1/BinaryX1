@@ -24,10 +24,6 @@ Hi there! My name is Binary Xiao, I am a software developer with experience in b
 Co-developing an autonomous drone platform for small reconnaissance teams.
 Projects include an onboard computer vision model, drone runtime software, a ground control application, and a cloud platform application.
 
-**My work:** Real-time thermal video inference with a fine-tuned
-YOLOv12 model, asynchronous WebSocket communication, autonomous
-flight workflows, operator controls, mission data synchronization, cloud platform and operator application development.
-
 **Stack:** Rust, Python, PyTorch, OpenCV, MAVSDK, NVIDIA Jetson, FastAPI,
 TypeScript, React, Tauri
 
